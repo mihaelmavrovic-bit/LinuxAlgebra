@@ -1,0 +1,11 @@
+#ignore specifičnu datoteku
+txt.txt
+
+#ignore tipove datoteka
+*.jpg
+*.html
+
+
+#ignore mapu/direktorij 
+proba/
+
